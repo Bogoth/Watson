@@ -1,0 +1,4 @@
+a: valid | B A
+b: valid | D C
+c: invalid
+d: valid | D E F

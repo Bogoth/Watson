@@ -1,0 +1,12 @@
+A: Chairs (are)-> for sitting
+B: Sofas (are)-> Chairs
+a: Sofas <-(are) for sitting
+
+C: Vampires -> drink blood
+D: Chad (is a)-> Vampires{Vampire}
+b: (does) Chad <- drink blood
+
+E: Vampires (are)-> Human
+F: Human{Humans} (go for)-> walks
+c: (do) Human{Humans} <- drink blood
+d: (does) Chad (go for)<- walks

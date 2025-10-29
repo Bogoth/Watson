@@ -1,7 +1,9 @@
 plugins {
     id 'application'
     id 'groovy'
+    id 'antlr'
 }
+
 
 group = 'me.jardine.watson'
 version = '1.0-SNAPSHOT'
@@ -10,12 +12,18 @@ application {
     mainClassName = 'me.jardine.watson.Main'
 }
 
+generateGrammarSource {
+    def pkg = 'me.jardine.watson.parser';
+    arguments = arguments += ['-package', pkg]
+    outputDirectory = new File(outputDirectory, pkg.replaceAll(/\./, '/'))
+}
+
 repositories {
     mavenCentral()
 }
 
 dependencies {
-    implementation 'org.antlr:antlr4:4.13.2'
+    antlr 'org.antlr:antlr4:4.9.3'
 
     testImplementation 'org.spockframework:spock-core:2.4-M4-groovy-2.5'
     testImplementation platform('org.junit:junit-bom:5.9.1')
